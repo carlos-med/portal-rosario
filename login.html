@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login Administrador</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>🔐 Acceso Administrador</h1>
+
+<div class="card" style="max-width:400px;">
+
+<input
+type="text"
+id="usuario"
+placeholder="Usuario"
+style="width:100%;padding:12px;margin-bottom:10px;">
+
+<input
+type="password"
+id="password"
+placeholder="Contraseña"
+style="width:100%;padding:12px;margin-bottom:10px;">
+
+<button onclick="login()">
+Ingresar
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+</section>
+
+<script>
+
+function login(){
+
+let usuario =
+document.getElementById("usuario").value;
+
+let password =
+document.getElementById("password").value;
+
+if(
+usuario === "admin"
+&&
+password === "rosario2026"
+){
+
+window.location.href =
+"admin.html";
+
+}
+else{
+
+document.getElementById("mensaje").innerHTML =
+"❌ Datos incorrectos";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
